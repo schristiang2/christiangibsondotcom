@@ -2,7 +2,7 @@
 (function () {
   var pages = [
     ['/burdenedhope', 'Home'], ['/burdenedhope/collection', 'Collection'], ['/burdenedhope/brand-tee', 'Product'],
-    ['/burdenedhope/gospel', 'The Gospel'], ['/burdenedhope/prelaunch', 'Pre-launch']
+    ['/burdenedhope/our-story', 'Our Story'], ['/burdenedhope/gospel', 'The Gospel'], ['/burdenedhope/prelaunch', 'Pre-launch']
   ];
   var here = location.pathname.replace(/\/(index)?(\.html)?$/, '').replace(/\.html$/, '') || '/burdenedhope';
   var bar = document.createElement('nav');
