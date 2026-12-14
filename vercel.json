@@ -94,6 +94,11 @@
       "source": "/burdenedhope/product",
       "destination": "/burdenedhope/brand-tee",
       "permanent": false
+    },
+    {
+      "source": "/burdenedhope/our-story",
+      "destination": "/burdenedhope/ourstory",
+      "permanent": false
     }
   ]
 }
