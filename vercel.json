@@ -34,7 +34,11 @@
       "destination": "/briefs/burdenedhope/index.html"
     },
     {
-      "source": "/((?!api/|projectsmashburger|golfmonkey|gmdashboard|blog/|albumrank|burdenedhope|briefs/).*)",
+      "source": "/lwtchandoff",
+      "destination": "/lwtchandoff/index.html"
+    },
+    {
+      "source": "/((?!api/|projectsmashburger|golfmonkey|gmdashboard|blog/|albumrank|burdenedhope|briefs/|lwtchandoff).*)",
       "destination": "/"
     }
   ],

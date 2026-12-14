@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Living Water Trading Co — Website handoff guide</title>
+<meta name="description" content="How to move the Living Water Trading Co website into your own accounts, by Christian Gibson.">
+<meta name="theme-color" content="#14201F">
+<style>
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:#F7F6F2;color:#17201F;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Helvetica,Arial,sans-serif;font-size:17px;line-height:1.65}
+  a{color:#1F5F5B;text-underline-offset:3px}
+  .wrap{max-width:780px;margin:0 auto;padding:0 24px}
+  header.cover{background:#14201F;color:#E9EEEC;padding:72px 0 56px}
+  .kicker{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#8FC2BC;margin:0 0 18px;font-weight:600}
+  h1{font-size:clamp(34px,6vw,52px);line-height:1.05;letter-spacing:-.02em;margin:0 0 20px;font-weight:700}
+  .cover p{margin:0 0 14px;color:#C9D3D1;max-width:640px}
+  .cover .meta{margin-top:24px;font-size:14px;color:#8A9895}
+  .options{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:28px}
+  .options div{border:1px solid #2C3B39;border-radius:10px;padding:16px 18px}
+  .options strong{display:block;color:#fff;margin-bottom:4px}
+  .options span{color:#AEBBB8;font-size:15px}
+  main section{padding:56px 0 8px}
+  h2{font-size:26px;line-height:1.2;letter-spacing:-.01em;margin:0 0 14px}
+  h3{font-size:19px;margin:36px 0 10px}
+  p{margin:0 0 16px}
+  .table{overflow-x:auto;margin:20px 0 24px;border:1px solid #DEDCD4;border-radius:10px;background:#fff}
+  table{width:100%;border-collapse:collapse;font-size:15.5px}
+  th,td{text-align:left;padding:12px 14px;vertical-align:top;border-top:1px solid #ECEAE3}
+  thead th{border-top:0;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#5E6B69;background:#FBFAF7}
+  td:first-child{font-weight:600;white-space:nowrap}
+  ol.steps{counter-reset:s;list-style:none;padding:0;margin:24px 0}
+  ol.steps>li{counter-increment:s;position:relative;padding:0 0 22px 52px}
+  ol.steps>li::before{content:counter(s);position:absolute;left:0;top:-2px;width:34px;height:34px;border-radius:50%;background:#14201F;color:#fff;font-weight:700;font-size:15px;display:flex;align-items:center;justify-content:center}
+  ol.steps>li>strong{display:block;font-size:18px;margin-bottom:6px}
+  ol.steps ul{margin:0;padding-left:18px}
+  ol.steps ul li{margin-bottom:6px}
+  ol.plain{padding-left:22px}
+  ol.plain li{margin-bottom:6px}
+  ul.help{padding-left:18px}
+  ul.help li{margin-bottom:8px}
+  code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.88em;background:#ECEAE3;padding:2px 6px;border-radius:5px;word-break:break-word}
+  .callout{border-left:3px solid #1F5F5B;background:#EEF4F2;padding:14px 18px;border-radius:0 8px 8px 0;margin:8px 0 16px}
+  .sources{font-size:15px}
+  .sources ul{padding-left:18px}
+  footer{margin-top:64px;background:#14201F;color:#8A9895;text-align:center;padding:40px 0;font-size:14px}
+  footer a{color:#C9D3D1}
+  @media (max-width:640px){.options{grid-template-columns:1fr} td:first-child{white-space:normal} body{font-size:16px}}
+</style>
+</head>
+<body>
+
+<header class="cover">
+  <div class="wrap">
+    <p class="kicker">Living Water Trading Co · Website handoff</p>
+    <h1>Website handoff guide</h1>
+    <p>Your website runs on three of my accounts right now: GitHub, Vercel and Cloudflare. This guide covers how to move everything into accounts you own, so the site and its code are under your accounts.</p>
+    <p>You have two options, and both are fine with me:</p>
+    <div class="options">
+      <div><strong>Take it over yourself</strong><span>Follow the steps below, and the site, code, domain and billing all move to you.</span></div>
+      <div><strong>Keep me on it</strong><span>I'll keep building and managing it. Even then, I'd still recommend moving the accounts into your name, so you own everything and I work in it as a collaborator.</span></div>
+    </div>
+    <p class="meta">Christian Gibson · December 14, 2026</p>
+  </div>
+</header>
+
+<main class="wrap">
+
+<section>
+  <h2>How the site is set up today</h2>
+  <p>The code lives on GitHub. Vercel builds and hosts it, and Cloudflare points the domain at Vercel. Each time a change is pushed to GitHub, Vercel rebuilds the site and publishes it automatically.</p>
+  <div class="table"><table>
+    <thead><tr><th>Service</th><th>What it does for the site</th><th>Owned by now</th><th>Owned by after the move</th></tr></thead>
+    <tbody>
+      <tr><td>GitHub</td><td>Stores the code and its history</td><td>Me</td><td>You</td></tr>
+      <tr><td>Vercel</td><td>Builds the code and serves the live site</td><td>Me</td><td>You</td></tr>
+      <tr><td>Cloudflare</td><td>Runs the domain's DNS so the address points to Vercel</td><td>Me</td><td>You</td></tr>
+      <tr><td>Domain registrar</td><td>Where the domain name is registered and renewed</td><td>To confirm</td><td>You</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section>
+  <h2>Accounts you'll need</h2>
+  <p>You need three accounts to own the site: GitHub, Vercel and Cloudflare. Sign up for all of them with the same business email, and turn on two-factor sign-in for each one.</p>
+  <div class="table"><table>
+    <thead><tr><th>Account</th><th>Why you need it</th><th>Cost</th></tr></thead>
+    <tbody>
+      <tr><td><a href="https://github.com/signup">GitHub</a></td><td>Holds the code. Vercel deploys from it.</td><td>Free</td></tr>
+      <tr><td><a href="https://vercel.com/signup">Vercel</a></td><td>Hosts the live site. Sign up with "Continue with GitHub" so the two are linked from the start.</td><td>The free Hobby plan is for personal, non-commercial sites. A business site should be on the paid Pro plan.</td></tr>
+      <tr><td><a href="https://dash.cloudflare.com/sign-up">Cloudflare</a></td><td>Manages the domain's DNS, and the registration too if the domain was bought through Cloudflare</td><td>The Free plan is enough</td></tr>
+      <tr><td>Claude (optional)</td><td>Lets you ask Claude to make changes, check deploys and fix DNS (see the last section)</td><td>Connecting Vercel and Cloudflare requires a paid plan (Pro or higher)</td></tr>
+    </tbody>
+  </table></div>
+  <p class="callout">Once your accounts are set up, send me your GitHub username, the email on your Vercel account and your Cloudflare account ID. You can find the account ID on the Cloudflare dashboard's overview page.</p>
+</section>
+
+<section>
+  <h2>Moving the site to your accounts</h2>
+  <p>Work through these steps in order: code first, then hosting, then the domain. If we do it this way, the site shouldn't go down at any point. Plan for about an hour of hands-on time, then up to a day for DNS changes to take effect.</p>
+  <ol class="steps">
+    <li><strong>Move the code on GitHub.</strong>
+      <ul>
+        <li>In the repo, I go to Settings → General → Danger Zone → Transfer ownership and enter your username.</li>
+        <li>You accept the transfer from the email GitHub sends. The full history comes with it, and links to the old address redirect to the new one.</li>
+      </ul></li>
+    <li><strong>Move the project on Vercel.</strong>
+      <ul>
+        <li>Transfer (keeps everything): I start the transfer from the project's Settings → Advanced → Transfer Project, and you accept it on your Vercel team. Deployments, settings and environment variables all move over. Integrations have to be added again afterward.</li>
+        <li>Fresh import (if the transfer doesn't work): in Vercel, you choose Add New → Project and import the repo from your GitHub. I'll send you the environment variables to paste in.</li>
+        <li>Either way, open the project's Settings → Git and check that it's connected to the repo in <em>your</em> GitHub.</li>
+      </ul></li>
+    <li><strong>Point the domain at your Vercel project.</strong>
+      <ul>
+        <li>Add the domain under your project's Settings → Domains, and I remove it from mine. Vercel shows the DNS records it expects.</li>
+      </ul></li>
+    <li><strong>Move the domain on Cloudflare.</strong>
+      <ul>
+        <li>In your Cloudflare account, add the domain as a new site and choose the Free plan. Cloudflare imports the existing DNS records, and I'll send you an export so you can check them against the old ones.</li>
+        <li>If the domain was bought through Cloudflare: I turn off DNSSEC, then request a move to your account ID, and you approve it. Your account then handles renewals.</li>
+        <li>If it was bought elsewhere (GoDaddy, Namecheap, etc.): log in there and change the nameservers to the two that your Cloudflare account shows you.</li>
+      </ul></li>
+    <li><strong>Check that everything works.</strong>
+      <ul>
+        <li>Once Cloudflare marks the domain Active, open the site on your phone and laptop. Make a small change, push it, and confirm the live site updates.</li>
+      </ul></li>
+    <li><strong>I disconnect.</strong>
+      <ul>
+        <li>I delete the old Cloudflare site and the old Vercel project, and remove my GitHub access, unless you'd like me to stay on as a collaborator.</li>
+      </ul></li>
+  </ol>
+  <p>Still to confirm: where the domain is registered, and whose card pays for its renewal.</p>
+</section>
+
+<section>
+  <h2>Making changes once it's yours</h2>
+  <p>Pushing to the <code>main</code> branch publishes the site. Pushing to any other branch gets you a private preview link to test with first.</p>
+  <ol class="plain">
+    <li>Install <a href="https://nodejs.org">Node.js</a> (the LTS version), <a href="https://git-scm.com">Git</a> and a code editor such as VS Code.</li>
+    <li>Clone the repo, then run <code>npm install</code> and <code>npm run dev</code> to see the site locally at <code>localhost:3000</code>.</li>
+    <li>Make changes on a new branch and push it. Vercel posts a preview link on the pull request.</li>
+    <li>When the preview looks right, merge into <code>main</code>. The live site updates within a minute or two.</li>
+  </ol>
+  <p>Environment variables, such as API keys, are kept in Vercel under Settings → Environment Variables, not in the code. If you need them for local work, <code>vercel env pull</code> copies them to your machine.</p>
+</section>
+
+<section>
+  <h2>Where I can still help</h2>
+  <p>Whether you take over or not, I'm still happy to do the building and admin for you. I also completely understand if you'd like to run it yourself. Either way, there's no pressure.</p>
+  <ul class="help">
+    <li><strong>If you keep me on:</strong> you own the accounts and add me as a collaborator on GitHub and a member on your Vercel team. I handle the updates, fixes and DNS, and you can remove my access whenever you like.</li>
+    <li><strong>If you take over:</strong> I'll go through the move with you and stay available for questions afterward.</li>
+  </ul>
+
+  <h3>Setting up Claude with Vercel and Cloudflare</h3>
+  <p>I can also help you connect Claude to your Vercel and Cloudflare accounts. Then you can ask in plain English for things like "why did the last deploy fail?" or "add a DNS record for email," and Claude checks the account or makes the change. Both connections sign you in through the service itself, so you never share a password or API key with Claude.</p>
+  <div class="table"><table>
+    <thead><tr><th>Service</th><th>Connection URL</th><th>What Claude can do with it</th></tr></thead>
+    <tbody>
+      <tr><td><a href="https://vercel.com/docs/agent-resources/vercel-mcp">Vercel MCP</a></td><td><code>https://mcp.vercel.com</code></td><td>Check deployments and build logs, manage projects, domains and environment variables, search Vercel's docs</td></tr>
+      <tr><td><a href="https://developers.cloudflare.com/agents/model-context-protocol/mcp-servers-for-cloudflare">Cloudflare MCP</a></td><td><code>https://mcp.cloudflare.com/mcp</code></td><td>View and change DNS records and other Cloudflare settings, search Cloudflare's docs</td></tr>
+    </tbody>
+  </table></div>
+  <p>In the Claude app, each of these is added as a custom connector. In Claude Code, it's one command per service, for example <code>claude mcp add --transport http vercel https://mcp.vercel.com</code>. A 30-minute call is enough to get both connected and test them on your site.</p>
+</section>
+
+<section class="sources">
+  <h2>Sources</h2>
+  <ul>
+    <li><a href="https://vercel.com/docs/projects/transferring-projects">Vercel: Transferring a project</a></li>
+    <li><a href="https://developers.cloudflare.com/fundamentals/manage-domains/move-domain/">Cloudflare: Move a domain between accounts</a></li>
+    <li><a href="https://developers.cloudflare.com/registrar/account-options/inter-account-transfer/">Cloudflare: Move a Registrar domain between accounts</a></li>
+    <li><a href="https://vercel.com/docs/agent-resources/vercel-mcp">Vercel MCP server</a></li>
+    <li><a href="https://developers.cloudflare.com/agents/model-context-protocol/mcp-servers-for-cloudflare">Cloudflare MCP servers</a></li>
+  </ul>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap"><p>Prepared by <a href="https://christiangibson.com">Christian Gibson</a></p></div>
+</footer>
+
+</body>
+</html>
