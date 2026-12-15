@@ -183,12 +183,17 @@ const groups: Group[] = [
     works: [
       {
         id: 'music',
-        title: 'instrumental album',
-        role: 'house / electronic',
+        title: 'chs (cool house songs)',
+        role: 'ep · cg.',
         year: '2026',
         description:
-          'a finished instrumental record produced in logic pro. looking for vocalists.',
+          'a solo house ep by christian gibson. self produced, mixed, and mastered.',
         tech: ['logic pro'],
+        links: [
+          { label: 'apple music', url: 'https://music.apple.com/us/artist/cg/1655944451' },
+          { label: 'spotify', url: 'https://open.spotify.com/artist/4GXK6YcWg7qOgL8x0OrMir' },
+          { label: 'listen', url: 'https://christiangibson.com/chs' },
+        ],
       },
       {
         id: 'be-honest',
@@ -201,6 +206,7 @@ const groups: Group[] = [
         links: [
           { label: 'apple music', url: 'https://music.apple.com/us/album/be-honest-ep/1654811790' },
           { label: 'spotify', url: 'https://open.spotify.com/album/2IaBGeiRPSBGFGQn8I13b0' },
+          { label: 'listen', url: 'https://christiangibson.com/behonest' },
         ],
       },
       {
@@ -359,7 +365,7 @@ export function NewWorks() {
             <div>
               <h1 className={`${fg} text-2xl md:text-4xl tracking-wide`}>works</h1>
               <p className={`${muted} text-xs md:text-sm mt-2`}>
-                client sites, product work and things i build for fun.
+                client sites, product work and things i make for fun.
               </p>
             </div>
             <span className={`${muted} text-xs tabular-nums whitespace-nowrap shrink-0 pl-4`}>
