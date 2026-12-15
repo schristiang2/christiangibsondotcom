@@ -46,6 +46,14 @@
       "destination": "/music/behonest/index.html"
     },
     {
+      "source": "/music/chs",
+      "destination": "/music/chs/index.html"
+    },
+    {
+      "source": "/music/chs/",
+      "destination": "/music/chs/index.html"
+    },
+    {
       "source": "/((?!api/|projectsmashburger|golfmonkey|gmdashboard|blog/|albumrank|burdenedhope|briefs/|lwtchandoff|music/).*)",
       "destination": "/"
     }
