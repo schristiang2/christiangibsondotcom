@@ -27,16 +27,17 @@ const groups: Group[] = [
     id: 'clients',
     label: 'client work',
     works: [
-      {
-        id: 'advanced-power-wash',
-        title: 'advanced power wash',
-        role: 'site, ongoing care + front-end redesign',
-        year: '2026',
-        description:
-          'exterior cleaning company in myrtle beach. i run the site end to end and expanded it for their new holiday lighting service. now rebuilding the front end so it feels hand-made, not generated.',
-        tech: ['design', 'development', 'hosting'],
-        url: 'https://advancedpowerwashmb.com/',
-      },
+      // hidden for now: advanced power wash
+//       {
+//         id: 'advanced-power-wash',
+//         title: 'advanced power wash',
+//         role: 'site, ongoing care + front-end redesign',
+//         year: '2026',
+//         description:
+//           'exterior cleaning company in myrtle beach. i run the site end to end and expanded it for their new holiday lighting service. now rebuilding the front end so it feels hand-made, not generated.',
+//         tech: ['design', 'development', 'hosting'],
+//         url: 'https://advancedpowerwashmb.com/',
+//       },
       {
         id: 'project-smashburger',
         title: 'project smashburger',
