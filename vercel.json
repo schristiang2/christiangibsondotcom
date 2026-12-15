@@ -38,7 +38,15 @@
       "destination": "/lwtchandoff/index.html"
     },
     {
-      "source": "/((?!api/|projectsmashburger|golfmonkey|gmdashboard|blog/|albumrank|burdenedhope|briefs/|lwtchandoff).*)",
+      "source": "/music/behonest",
+      "destination": "/music/behonest/index.html"
+    },
+    {
+      "source": "/music/behonest/",
+      "destination": "/music/behonest/index.html"
+    },
+    {
+      "source": "/((?!api/|projectsmashburger|golfmonkey|gmdashboard|blog/|albumrank|burdenedhope|briefs/|lwtchandoff|music/).*)",
       "destination": "/"
     }
   ],
