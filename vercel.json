@@ -55,19 +55,11 @@
     },
     {
       "source": "/music/RANA",
-      "destination": "/music/rana/index.html"
+      "destination": "/music/RANA/index.html"
     },
     {
       "source": "/music/RANA/",
-      "destination": "/music/rana/index.html"
-    },
-    {
-      "source": "/music/rana",
-      "destination": "/music/rana/index.html"
-    },
-    {
-      "source": "/music/rana/",
-      "destination": "/music/rana/index.html"
+      "destination": "/music/RANA/index.html"
     },
     {
       "source": "/((?!api/|projectsmashburger|golfmonkey|gmdashboard|blog/|albumrank|burdenedhope|briefs/|lwtchandoff|music/).*)",
