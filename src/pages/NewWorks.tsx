@@ -138,6 +138,17 @@ const groups: Group[] = [
     label: 'personal builds',
     works: [
       {
+        id: 'claude-switch',
+        title: 'claude switch',
+        role: 'macos menu bar app',
+        year: '2026',
+        description:
+          'switch between claude accounts, like work and personal, in one click. each profile opens its own claude desktop window or claude code session with separate sign-in, settings and history. free and open source.',
+        tech: ['swift', 'swiftui', 'macos'],
+        url: 'https://github.com/schristiang2/claude-switch',
+        linkLabel: 'github',
+      },
+      {
         id: 'unslop',
         title: 'unslop',
         role: 'brand + pre-launch site',
