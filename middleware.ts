@@ -79,6 +79,8 @@ export const config = {
     '/burdenedhope/:path*',
     '/briefs/burdenedhope',
     '/briefs/burdenedhope/:path*',
+    '/music/rana',
+    '/music/rana/',
   ],
 };
 
@@ -114,6 +116,11 @@ function siteFor(pathname: string): Site | undefined {
 
 export default async function middleware(request: Request) {
   const url = new URL(request.url);
+  // Lowercase alias for the RANA single page. Compared exactly, so /music/RANA
+  // (which the matcher may also catch, case-insensitively) passes straight through.
+  if (url.pathname === '/music/rana' || url.pathname === '/music/rana/') {
+    return Response.redirect(new URL('/music/RANA', url), 308);
+  }
   const site = siteFor(url.pathname);
   if (!site) return next();
   if ((site.open ?? []).some((p) => url.pathname.startsWith(p))) return next();
