@@ -89,7 +89,6 @@ li.open .panel{grid-template-rows:1fr}
 .soc a:hover{opacity:1;transform:scale(1.05)}
 .soc svg{width:28px;height:28px}
 .bio p{font-size:13px;line-height:1.5;margin-bottom:12px}
-.bio .quote{text-transform:none}
 @media(min-width:768px){
  .card{padding:48px}.top{grid-template-columns:256px minmax(0,1fr);gap:40px;margin-bottom:32px}
  .top img{width:256px;height:256px;justify-self:start}
