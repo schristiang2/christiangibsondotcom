@@ -161,8 +161,8 @@ export function OnePage({ initial = 'home' }: { initial?: Section }) {
             </div>
           </div>
           <div className="bio">
-            <p>built with intention. a mix of design, code, and curiosity.<br />i make things that feel alive on the web: small details, thoughtful motion, clean structure.</p>
-            <p className="quote">When I was 15, just before I walked into my first interview at Chick-fil-A, my mom told me that in anything I do, I will always represent something bigger than myself. When I put on the uniform, I would represent Chick-fil-A. But most importantly, whatever I do, I represent Jesus Christ.</p>
+            <p>built with intention. a mix of design, code, and curiosity.<br /><br />i make things that feel alive on the web: small details, thoughtful motion, clean structure.</p>
+            <p>when I was 15, just before I walked into my first interview at Chick-fil-A, my mom told me that in anything I do, I will always represent something bigger than myself. When I put on the uniform, I would represent Chick-fil-A. But most importantly, in whatever I do, I represent Jesus Christ.</p>
           </div>
         </div>
       </section>
