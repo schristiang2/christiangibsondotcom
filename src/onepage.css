@@ -2,7 +2,7 @@
 :root{color-scheme:dark;--fg:#fff;--mute:rgba(255,255,255,.5);--line:rgba(255,255,255,.15);--chip:rgba(255,255,255,.1);--panel:#2A2A2A}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth}
-body{margin:0;background:#000;color:var(--fg);font:16px/1.5 'Space Mono',ui-monospace,Menlo,monospace;overflow-x:clip;text-transform:lowercase}
+body{margin:0;background:#000;color:var(--fg);font:16px/1.5 ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;overflow-x:clip;text-transform:lowercase}
 h1,h2,h3,p{margin:0}
 a{color:inherit}
 section{position:relative;min-height:100svh}

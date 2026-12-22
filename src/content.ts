@@ -48,7 +48,6 @@ export const GROUPS: Group[] = [
   ['madilyn gibson','portfolio site','2024','a clean, minimal portfolio for photography and creative work.',['react','typescript','tailwind css'],[['visit site','https://madilyngibson.com/']]],
   ['tim gabrielson','site','2023','comedian, magician and keynote speaker.',['design','development'],[]]]},
  {l:'product · ezhomesearch',w:[
-  ['ezhomesearch redesign','website redesign','2026','a ground-up redesign of the ezhomesearch home search experience, built on the new shared design system so web and mobile look and feel like one product.',['design','rails 7','react','design system'],[]],
   ['ez design system','shared components for web + mobile','2026','design tokens and foundational components (buttons, surfaces, forms) shared by the ezhomesearch website and app, with storybook previews and visual diffs on every pr.',['react','storybook','chromatic','design tokens'],[]],
   ['meta listings catalog','integration','2026','pipes real estate listings into meta ad catalogs so they can run as home-listing ads.',['rails 7','postgresql','graph api'],[]]]},
  {l:'personal builds',w:[
